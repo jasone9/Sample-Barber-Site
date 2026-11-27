@@ -1,0 +1,12 @@
+{
+  "name": "forme-salon-barbershop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A sample salon and barbershop website",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
+
